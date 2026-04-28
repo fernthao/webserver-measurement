@@ -1,0 +1,9 @@
+INPUT_FILE = "tranco.csv"
+TOP_N = 100000
+HTTP_TIMEOUT = 8
+CONCURRENCY = 300
+OUTPUT_WEBSERVERS = "webservers.txt"
+OUTPUT_IPS = "ips.txt"
+OUTPUT_TLS = "tls_results.json"
+TLS_VERSIONS = ["tls1.0", "tls1.1", "tls1.2", "tls1.3"]
+ZGRAB_SENDERS = 500
